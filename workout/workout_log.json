@@ -21615,5 +21615,399 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-06": {
+    "planned": "🏃 Easy 러닝 5~6km (무릎 조건부)",
+    "done": true,
+    "actual": "러닝 21.38km @5:40",
+    "metrics": {
+      "type": "run",
+      "distance_km": 21.38,
+      "pace_per_km": "5:40",
+      "avg_hr": 149,
+      "max_hr": 181,
+      "cadence": 177,
+      "training_load": 208,
+      "laps": [
+        {
+          "distance": 1000,
+          "duration": 338,
+          "avg_hr": 129,
+          "max_hr": 136,
+          "pace_sec": 338,
+          "pace_str": "5:38"
+        },
+        {
+          "distance": 1000,
+          "duration": 333,
+          "avg_hr": 130,
+          "max_hr": 135,
+          "pace_sec": 333,
+          "pace_str": "5:32"
+        },
+        {
+          "distance": 1000,
+          "duration": 332,
+          "avg_hr": 134,
+          "max_hr": 139,
+          "pace_sec": 332,
+          "pace_str": "5:32"
+        },
+        {
+          "distance": 1000,
+          "duration": 348,
+          "avg_hr": 139,
+          "max_hr": 144,
+          "pace_sec": 348,
+          "pace_str": "5:47"
+        },
+        {
+          "distance": 1000,
+          "duration": 351,
+          "avg_hr": 140,
+          "max_hr": 145,
+          "pace_sec": 351,
+          "pace_str": "5:51"
+        },
+        {
+          "distance": 1000,
+          "duration": 341,
+          "avg_hr": 142,
+          "max_hr": 148,
+          "pace_sec": 341,
+          "pace_str": "5:40"
+        },
+        {
+          "distance": 1000,
+          "duration": 349,
+          "avg_hr": 143,
+          "max_hr": 149,
+          "pace_sec": 349,
+          "pace_str": "5:48"
+        },
+        {
+          "distance": 1000,
+          "duration": 343,
+          "avg_hr": 145,
+          "max_hr": 150,
+          "pace_sec": 343,
+          "pace_str": "5:43"
+        },
+        {
+          "distance": 1000,
+          "duration": 348,
+          "avg_hr": 146,
+          "max_hr": 151,
+          "pace_sec": 348,
+          "pace_str": "5:47"
+        },
+        {
+          "distance": 1000,
+          "duration": 345,
+          "avg_hr": 148,
+          "max_hr": 151,
+          "pace_sec": 345,
+          "pace_str": "5:44"
+        },
+        {
+          "distance": 1000,
+          "duration": 349,
+          "avg_hr": 147,
+          "max_hr": 152,
+          "pace_sec": 349,
+          "pace_str": "5:48"
+        },
+        {
+          "distance": 1000,
+          "duration": 345,
+          "avg_hr": 151,
+          "max_hr": 160,
+          "pace_sec": 345,
+          "pace_str": "5:44"
+        },
+        {
+          "distance": 1000,
+          "duration": 341,
+          "avg_hr": 150,
+          "max_hr": 153,
+          "pace_sec": 341,
+          "pace_str": "5:41"
+        },
+        {
+          "distance": 1000,
+          "duration": 342,
+          "avg_hr": 152,
+          "max_hr": 156,
+          "pace_sec": 342,
+          "pace_str": "5:42"
+        },
+        {
+          "distance": 1000,
+          "duration": 340,
+          "avg_hr": 154,
+          "max_hr": 162,
+          "pace_sec": 340,
+          "pace_str": "5:39"
+        },
+        {
+          "distance": 1000,
+          "duration": 340,
+          "avg_hr": 155,
+          "max_hr": 160,
+          "pace_sec": 340,
+          "pace_str": "5:40"
+        },
+        {
+          "distance": 1000,
+          "duration": 342,
+          "avg_hr": 155,
+          "max_hr": 164,
+          "pace_sec": 342,
+          "pace_str": "5:41"
+        },
+        {
+          "distance": 1000,
+          "duration": 342,
+          "avg_hr": 158,
+          "max_hr": 161,
+          "pace_sec": 342,
+          "pace_str": "5:42"
+        },
+        {
+          "distance": 1000,
+          "duration": 341,
+          "avg_hr": 162,
+          "max_hr": 169,
+          "pace_sec": 341,
+          "pace_str": "5:40"
+        },
+        {
+          "distance": 1000,
+          "duration": 329,
+          "avg_hr": 170,
+          "max_hr": 179,
+          "pace_sec": 329,
+          "pace_str": "5:29"
+        },
+        {
+          "distance": 1000,
+          "duration": 331,
+          "avg_hr": 176,
+          "max_hr": 181,
+          "pace_sec": 331,
+          "pace_str": "5:30"
+        },
+        {
+          "distance": 381,
+          "duration": 113,
+          "avg_hr": 176,
+          "max_hr": 180,
+          "pace_sec": 298,
+          "pace_str": "4:57"
+        }
+      ]
+    },
+    "training_zone": "tempo",
+    "note": "유산소 4.5 / 무산소 0.6 | 부하 208",
+    "garmin_id": 25305443459,
+    "start_time": "08:52",
+    "garmin_ids": [
+      25305443459
+    ],
+    "all_metrics": [
+      {
+        "type": "run",
+        "distance_m": 21380.0,
+        "duration_sec": null,
+        "avg_hr": 149,
+        "max_hr": 181,
+        "avg_pace": "5:40",
+        "avg_speed": null,
+        "training_load": 208,
+        "garmin_id": 25305443459,
+        "laps": [
+          {
+            "distance": 1000,
+            "duration": 338,
+            "avg_hr": 129,
+            "max_hr": 136,
+            "pace_sec": 338,
+            "pace_str": "5:38"
+          },
+          {
+            "distance": 1000,
+            "duration": 333,
+            "avg_hr": 130,
+            "max_hr": 135,
+            "pace_sec": 333,
+            "pace_str": "5:32"
+          },
+          {
+            "distance": 1000,
+            "duration": 332,
+            "avg_hr": 134,
+            "max_hr": 139,
+            "pace_sec": 332,
+            "pace_str": "5:32"
+          },
+          {
+            "distance": 1000,
+            "duration": 348,
+            "avg_hr": 139,
+            "max_hr": 144,
+            "pace_sec": 348,
+            "pace_str": "5:47"
+          },
+          {
+            "distance": 1000,
+            "duration": 351,
+            "avg_hr": 140,
+            "max_hr": 145,
+            "pace_sec": 351,
+            "pace_str": "5:51"
+          },
+          {
+            "distance": 1000,
+            "duration": 341,
+            "avg_hr": 142,
+            "max_hr": 148,
+            "pace_sec": 341,
+            "pace_str": "5:40"
+          },
+          {
+            "distance": 1000,
+            "duration": 349,
+            "avg_hr": 143,
+            "max_hr": 149,
+            "pace_sec": 349,
+            "pace_str": "5:48"
+          },
+          {
+            "distance": 1000,
+            "duration": 343,
+            "avg_hr": 145,
+            "max_hr": 150,
+            "pace_sec": 343,
+            "pace_str": "5:43"
+          },
+          {
+            "distance": 1000,
+            "duration": 348,
+            "avg_hr": 146,
+            "max_hr": 151,
+            "pace_sec": 348,
+            "pace_str": "5:47"
+          },
+          {
+            "distance": 1000,
+            "duration": 345,
+            "avg_hr": 148,
+            "max_hr": 151,
+            "pace_sec": 345,
+            "pace_str": "5:44"
+          },
+          {
+            "distance": 1000,
+            "duration": 349,
+            "avg_hr": 147,
+            "max_hr": 152,
+            "pace_sec": 349,
+            "pace_str": "5:48"
+          },
+          {
+            "distance": 1000,
+            "duration": 345,
+            "avg_hr": 151,
+            "max_hr": 160,
+            "pace_sec": 345,
+            "pace_str": "5:44"
+          },
+          {
+            "distance": 1000,
+            "duration": 341,
+            "avg_hr": 150,
+            "max_hr": 153,
+            "pace_sec": 341,
+            "pace_str": "5:41"
+          },
+          {
+            "distance": 1000,
+            "duration": 342,
+            "avg_hr": 152,
+            "max_hr": 156,
+            "pace_sec": 342,
+            "pace_str": "5:42"
+          },
+          {
+            "distance": 1000,
+            "duration": 340,
+            "avg_hr": 154,
+            "max_hr": 162,
+            "pace_sec": 340,
+            "pace_str": "5:39"
+          },
+          {
+            "distance": 1000,
+            "duration": 340,
+            "avg_hr": 155,
+            "max_hr": 160,
+            "pace_sec": 340,
+            "pace_str": "5:40"
+          },
+          {
+            "distance": 1000,
+            "duration": 342,
+            "avg_hr": 155,
+            "max_hr": 164,
+            "pace_sec": 342,
+            "pace_str": "5:41"
+          },
+          {
+            "distance": 1000,
+            "duration": 342,
+            "avg_hr": 158,
+            "max_hr": 161,
+            "pace_sec": 342,
+            "pace_str": "5:42"
+          },
+          {
+            "distance": 1000,
+            "duration": 341,
+            "avg_hr": 162,
+            "max_hr": 169,
+            "pace_sec": 341,
+            "pace_str": "5:40"
+          },
+          {
+            "distance": 1000,
+            "duration": 329,
+            "avg_hr": 170,
+            "max_hr": 179,
+            "pace_sec": 329,
+            "pace_str": "5:29"
+          },
+          {
+            "distance": 1000,
+            "duration": 331,
+            "avg_hr": 176,
+            "max_hr": 181,
+            "pace_sec": 331,
+            "pace_str": "5:30"
+          },
+          {
+            "distance": 381,
+            "duration": 113,
+            "avg_hr": 176,
+            "max_hr": 180,
+            "pace_sec": 298,
+            "pace_str": "4:57"
+          }
+        ],
+        "open_water": false,
+        "start_time": "08:52",
+        "rpe": 8,
+        "feel": 50
+      }
+    ]
   }
 }
