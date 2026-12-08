@@ -22009,5 +22009,45 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-09": {
+    "planned": "🏊 수영 강습 06시 (평영 킥 제외)",
+    "done": true,
+    "actual": "자전거 40분",
+    "metrics": {
+      "type": "bike",
+      "distance_km": 0.0,
+      "duration_min": 40.1,
+      "avg_speed_kmh": null,
+      "avg_hr": 123,
+      "max_hr": 157,
+      "avg_power": 56.0,
+      "training_load": 17
+    },
+    "training_zone": "easy",
+    "note": "유산소 1.4 | 부하 17",
+    "garmin_id": 25336695392,
+    "start_time": "06:47",
+    "garmin_ids": [
+      25336695392
+    ],
+    "all_metrics": [
+      {
+        "type": "bike",
+        "distance_m": null,
+        "duration_sec": 2406.0,
+        "avg_hr": 123,
+        "max_hr": 157,
+        "avg_pace": null,
+        "avg_speed": null,
+        "training_load": 17,
+        "garmin_id": 25336695392,
+        "laps": null,
+        "open_water": false,
+        "start_time": "06:47",
+        "rpe": 4,
+        "feel": 50
+      }
+    ]
   }
 }
