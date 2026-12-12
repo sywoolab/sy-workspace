@@ -22049,5 +22049,54 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-12": {
+    "planned": "🏊 수영 개인강습 + 맨몸 연속 1.5km (가볍게)",
+    "done": true,
+    "actual": "수영 1600m 59분 @1:53/100m",
+    "metrics": {
+      "type": "swim",
+      "distance_m": 1600,
+      "duration_min": 59.2,
+      "moving_min": 30.4,
+      "pace_per_100m": "1:53",
+      "avg_hr": 119,
+      "max_hr": 174,
+      "swolf": 37,
+      "strokes": 568,
+      "avg_spm": null,
+      "training_load": 75
+    },
+    "training_zone": "easy",
+    "note": "유산소 2.4 / 무산소 2.2 | 부하 75",
+    "garmin_id": 25367256823,
+    "start_time": "07:07",
+    "garmin_ids": [
+      25367256823
+    ],
+    "all_metrics": [
+      {
+        "type": "swim",
+        "distance_m": 1600,
+        "duration_sec": 3552.0,
+        "avg_hr": 119,
+        "max_hr": 174,
+        "avg_pace": "1:53",
+        "avg_speed": null,
+        "training_load": 75,
+        "garmin_id": 25367256823,
+        "laps": null,
+        "open_water": false,
+        "start_time": "07:07",
+        "duration_min": 59.2,
+        "moving_min": 30.4,
+        "pace_per_100m": "1:53",
+        "swolf": 37,
+        "strokes": 568,
+        "avg_spm": null,
+        "rpe": 5,
+        "feel": 50
+      }
+    ]
   }
 }
