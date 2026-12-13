@@ -22098,5 +22098,228 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-13": {
+    "planned": "🏊+🏃 동호회 동계훈련 1회차 (수영 + 러닝, 러닝 상한 있음)",
+    "done": true,
+    "actual": "수영 2675m 102분 @1:53/100m + 러닝 9.82km @5:08",
+    "metrics": {
+      "type": "run",
+      "distance_km": 9.82,
+      "pace_per_km": "5:08",
+      "avg_hr": 167,
+      "max_hr": 185,
+      "cadence": 181,
+      "training_load": 260,
+      "laps": [
+        {
+          "distance": 1000,
+          "duration": 372,
+          "avg_hr": 141,
+          "max_hr": 155,
+          "pace_sec": 372,
+          "pace_str": "6:11"
+        },
+        {
+          "distance": 1000,
+          "duration": 336,
+          "avg_hr": 152,
+          "max_hr": 164,
+          "pace_sec": 336,
+          "pace_str": "5:36"
+        },
+        {
+          "distance": 1000,
+          "duration": 319,
+          "avg_hr": 163,
+          "max_hr": 170,
+          "pace_sec": 319,
+          "pace_str": "5:18"
+        },
+        {
+          "distance": 1000,
+          "duration": 315,
+          "avg_hr": 167,
+          "max_hr": 173,
+          "pace_sec": 315,
+          "pace_str": "5:15"
+        },
+        {
+          "distance": 1000,
+          "duration": 292,
+          "avg_hr": 170,
+          "max_hr": 176,
+          "pace_sec": 292,
+          "pace_str": "4:52"
+        },
+        {
+          "distance": 1000,
+          "duration": 298,
+          "avg_hr": 180,
+          "max_hr": 185,
+          "pace_sec": 298,
+          "pace_str": "4:57"
+        },
+        {
+          "distance": 1000,
+          "duration": 276,
+          "avg_hr": 180,
+          "max_hr": 184,
+          "pace_sec": 276,
+          "pace_str": "4:35"
+        },
+        {
+          "distance": 1000,
+          "duration": 272,
+          "avg_hr": 180,
+          "max_hr": 184,
+          "pace_sec": 272,
+          "pace_str": "4:32"
+        },
+        {
+          "distance": 1000,
+          "duration": 278,
+          "avg_hr": 181,
+          "max_hr": 184,
+          "pace_sec": 278,
+          "pace_str": "4:37"
+        },
+        {
+          "distance": 819,
+          "duration": 276,
+          "avg_hr": 164,
+          "max_hr": 185,
+          "pace_sec": 337,
+          "pace_str": "5:36"
+        }
+      ]
+    },
+    "training_zone": "interval",
+    "note": "유산소 3.1 / 무산소 2.3 | 부하 125 | 유산소 4.8 / 무산소 2.1 | 부하 260",
+    "garmin_id": 25378432114,
+    "start_time": "07:04",
+    "garmin_ids": [
+      25377714673,
+      25378432114
+    ],
+    "all_metrics": [
+      {
+        "type": "swim",
+        "distance_m": 2675,
+        "duration_sec": 6102.0,
+        "avg_hr": 126,
+        "max_hr": 173,
+        "avg_pace": "1:53",
+        "avg_speed": null,
+        "training_load": 125,
+        "garmin_id": 25377714673,
+        "laps": null,
+        "open_water": false,
+        "start_time": "07:04",
+        "duration_min": 101.7,
+        "moving_min": 50.5,
+        "pace_per_100m": "1:53",
+        "swolf": 39,
+        "strokes": 1102,
+        "avg_spm": null,
+        "rpe": 7,
+        "feel": 50
+      },
+      {
+        "type": "run",
+        "distance_km": 9.82,
+        "pace_per_km": "5:08",
+        "avg_hr": 167,
+        "max_hr": 185,
+        "cadence": 181,
+        "training_load": 260,
+        "laps": [
+          {
+            "distance": 1000,
+            "duration": 372,
+            "avg_hr": 141,
+            "max_hr": 155,
+            "pace_sec": 372,
+            "pace_str": "6:11"
+          },
+          {
+            "distance": 1000,
+            "duration": 336,
+            "avg_hr": 152,
+            "max_hr": 164,
+            "pace_sec": 336,
+            "pace_str": "5:36"
+          },
+          {
+            "distance": 1000,
+            "duration": 319,
+            "avg_hr": 163,
+            "max_hr": 170,
+            "pace_sec": 319,
+            "pace_str": "5:18"
+          },
+          {
+            "distance": 1000,
+            "duration": 315,
+            "avg_hr": 167,
+            "max_hr": 173,
+            "pace_sec": 315,
+            "pace_str": "5:15"
+          },
+          {
+            "distance": 1000,
+            "duration": 292,
+            "avg_hr": 170,
+            "max_hr": 176,
+            "pace_sec": 292,
+            "pace_str": "4:52"
+          },
+          {
+            "distance": 1000,
+            "duration": 298,
+            "avg_hr": 180,
+            "max_hr": 185,
+            "pace_sec": 298,
+            "pace_str": "4:57"
+          },
+          {
+            "distance": 1000,
+            "duration": 276,
+            "avg_hr": 180,
+            "max_hr": 184,
+            "pace_sec": 276,
+            "pace_str": "4:35"
+          },
+          {
+            "distance": 1000,
+            "duration": 272,
+            "avg_hr": 180,
+            "max_hr": 184,
+            "pace_sec": 272,
+            "pace_str": "4:32"
+          },
+          {
+            "distance": 1000,
+            "duration": 278,
+            "avg_hr": 181,
+            "max_hr": 184,
+            "pace_sec": 278,
+            "pace_str": "4:37"
+          },
+          {
+            "distance": 819,
+            "duration": 276,
+            "avg_hr": 164,
+            "max_hr": 185,
+            "pace_sec": 337,
+            "pace_str": "5:36"
+          }
+        ],
+        "garmin_id": 25378432114,
+        "start_time": "11:11",
+        "rpe": 8,
+        "feel": 50
+      }
+    ]
   }
 }
