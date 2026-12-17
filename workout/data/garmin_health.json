@@ -10894,19 +10894,19 @@
   },
   "2026-12-16": {
     "date": "2026-12-16",
-    "steps": 1099,
+    "steps": 3259,
     "stress": {
       "avg": 34,
       "max": 90,
-      "rest": 27.61,
-      "low": 50.1,
-      "medium": 9.41,
-      "high": 1.64
+      "rest": 27.85,
+      "low": 44.31,
+      "medium": 10.15,
+      "high": 1.1
     },
     "body_battery": {
       "max": 53,
       "min": 24,
-      "start": 46
+      "start": 39
     },
     "resting_hr": 53,
     "sleep": {
@@ -10924,6 +10924,46 @@
     },
     "training_readiness": {
       "score": 54,
+      "level": "MODERATE"
+    },
+    "training_status": {
+      "status": null,
+      "load": null,
+      "vo2max_run": null
+    }
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "steps": 232,
+    "stress": {
+      "avg": 19,
+      "max": 81,
+      "rest": 73.86,
+      "low": 19.39,
+      "medium": 2.18,
+      "high": 0.44
+    },
+    "body_battery": {
+      "max": 74,
+      "min": 22,
+      "start": 71
+    },
+    "resting_hr": 46,
+    "sleep": {
+      "duration_min": 365,
+      "score": 72,
+      "deep_min": 49,
+      "light_min": 244,
+      "rem_min": 72,
+      "awake_min": 7
+    },
+    "hrv": {
+      "weekly_avg": 46,
+      "last_night": 58,
+      "status": "BALANCED"
+    },
+    "training_readiness": {
+      "score": 55,
       "level": "MODERATE"
     },
     "training_status": {
