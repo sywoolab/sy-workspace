@@ -10934,19 +10934,19 @@
   },
   "2026-12-17": {
     "date": "2026-12-17",
-    "steps": 232,
+    "steps": 13397,
     "stress": {
-      "avg": 19,
-      "max": 81,
-      "rest": 73.86,
-      "low": 19.39,
-      "medium": 2.18,
-      "high": 0.44
+      "avg": 40,
+      "max": 97,
+      "rest": 27.2,
+      "low": 21.69,
+      "medium": 19.39,
+      "high": 7.04
     },
     "body_battery": {
       "max": 74,
-      "min": 22,
-      "start": 71
+      "min": 8,
+      "start": 13
     },
     "resting_hr": 46,
     "sleep": {
@@ -10964,6 +10964,86 @@
     },
     "training_readiness": {
       "score": 55,
+      "level": "MODERATE"
+    },
+    "training_status": {
+      "status": null,
+      "load": null,
+      "vo2max_run": null
+    }
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "steps": 5359,
+    "stress": {
+      "avg": 22,
+      "max": 88,
+      "rest": 60.11,
+      "low": 17.36,
+      "medium": 3.84,
+      "high": 0.98
+    },
+    "body_battery": {
+      "max": 69,
+      "min": 13,
+      "start": 48
+    },
+    "resting_hr": 47,
+    "sleep": {
+      "duration_min": 450,
+      "score": 85,
+      "deep_min": 96,
+      "light_min": 273,
+      "rem_min": 81,
+      "awake_min": 2
+    },
+    "hrv": {
+      "weekly_avg": 49,
+      "last_night": 52,
+      "status": "BALANCED"
+    },
+    "training_readiness": {
+      "score": 75,
+      "level": "HIGH"
+    },
+    "training_status": {
+      "status": null,
+      "load": null,
+      "vo2max_run": null
+    }
+  },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "steps": 211,
+    "stress": {
+      "avg": 15,
+      "max": 68,
+      "rest": 84.18,
+      "low": 11.22,
+      "medium": 0.26,
+      "high": 0.0
+    },
+    "body_battery": {
+      "max": 91,
+      "min": 48,
+      "start": 89
+    },
+    "resting_hr": 46,
+    "sleep": {
+      "duration_min": 354,
+      "score": 74,
+      "deep_min": 82,
+      "light_min": 207,
+      "rem_min": 65,
+      "awake_min": 20
+    },
+    "hrv": {
+      "weekly_avg": 49,
+      "last_night": 60,
+      "status": "BALANCED"
+    },
+    "training_readiness": {
+      "score": 60,
       "level": "MODERATE"
     },
     "training_status": {

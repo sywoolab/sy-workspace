@@ -22322,5 +22322,86 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-17": {
+    "planned": "실내 자전거 → 러닝",
+    "done": true,
+    "actual": "근력 훈련 62분",
+    "metrics": {
+      "type": "strength",
+      "training_load": 14
+    },
+    "training_zone": "easy",
+    "note": "유산소 0.9 / 무산소 0.3 | 부하 14",
+    "garmin_id": 25420974692,
+    "start_time": "14:24",
+    "garmin_ids": [
+      25420974692
+    ],
+    "all_metrics": [
+      {
+        "type": "strength",
+        "distance_m": null,
+        "duration_sec": null,
+        "avg_hr": null,
+        "max_hr": null,
+        "avg_pace": null,
+        "avg_speed": null,
+        "training_load": 14,
+        "garmin_id": 25420974692,
+        "laps": null,
+        "open_water": false,
+        "start_time": "14:24"
+      }
+    ]
+  },
+  "2026-12-19": {
+    "planned": "수영 개인강습 + 롱런",
+    "done": true,
+    "actual": "수영 1425m 56분 @1:48/100m",
+    "metrics": {
+      "type": "swim",
+      "distance_m": 1425,
+      "duration_min": 55.9,
+      "moving_min": 25.8,
+      "pace_per_100m": "1:48",
+      "avg_hr": 126,
+      "max_hr": 167,
+      "swolf": 36,
+      "strokes": 516,
+      "avg_spm": null,
+      "training_load": 70
+    },
+    "training_zone": "easy",
+    "note": "유산소 2.6 / 무산소 1.9 | 부하 70",
+    "garmin_id": 25438300272,
+    "start_time": "07:04",
+    "garmin_ids": [
+      25438300272
+    ],
+    "all_metrics": [
+      {
+        "type": "swim",
+        "distance_m": 1425,
+        "duration_sec": 3354.0,
+        "avg_hr": 126,
+        "max_hr": 167,
+        "avg_pace": "1:48",
+        "avg_speed": null,
+        "training_load": 70,
+        "garmin_id": 25438300272,
+        "laps": null,
+        "open_water": false,
+        "start_time": "07:04",
+        "duration_min": 55.9,
+        "moving_min": 25.8,
+        "pace_per_100m": "1:48",
+        "swolf": 36,
+        "strokes": 516,
+        "avg_spm": null,
+        "rpe": 6,
+        "feel": 50
+      }
+    ]
   }
 }
