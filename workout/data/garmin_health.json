@@ -11054,19 +11054,19 @@
   },
   "2026-12-20": {
     "date": "2026-12-20",
-    "steps": 21243,
+    "steps": 21600,
     "stress": {
-      "avg": 20,
-      "max": 87,
-      "rest": 43.16,
-      "low": 8.45,
-      "medium": 0.0,
-      "high": 0.94
+      "avg": 41,
+      "max": 94,
+      "rest": 32.3,
+      "low": 6.72,
+      "medium": 10.43,
+      "high": 12.54
     },
     "body_battery": {
       "max": 76,
-      "min": 32,
-      "start": 32
+      "min": 15,
+      "start": 15
     },
     "resting_hr": 49,
     "sleep": {
