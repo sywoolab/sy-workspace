@@ -22643,5 +22643,141 @@
         "feel": 50
       }
     ]
+  },
+  "2026-12-22": {
+    "planned": "러닝 Easy/품질",
+    "done": true,
+    "actual": "근력 훈련 54분 + 러닝 1.82km @10:56",
+    "metrics": {
+      "type": "run",
+      "distance_km": 1.82,
+      "pace_per_km": "10:56",
+      "avg_hr": 101,
+      "max_hr": 121,
+      "cadence": 131,
+      "training_load": 5,
+      "laps": [
+        {
+          "distance": 1000,
+          "duration": 659,
+          "avg_hr": 101,
+          "max_hr": 121,
+          "pace_sec": 659,
+          "pace_str": "10:59"
+        },
+        {
+          "distance": 820,
+          "duration": 535,
+          "avg_hr": 100,
+          "max_hr": 106,
+          "pace_sec": 653,
+          "pace_str": "10:53"
+        }
+      ]
+    },
+    "training_zone": "easy",
+    "note": "유산소 0.4 | 부하 6 | 유산소 0.4 | 부하 5",
+    "garmin_id": 25469701594,
+    "start_time": "14:42",
+    "garmin_ids": [
+      25469524590,
+      25469701594
+    ],
+    "all_metrics": [
+      {
+        "type": "strength",
+        "distance_m": null,
+        "duration_sec": null,
+        "avg_hr": null,
+        "max_hr": null,
+        "avg_pace": null,
+        "avg_speed": null,
+        "training_load": 6,
+        "garmin_id": 25469524590,
+        "laps": null,
+        "open_water": false,
+        "start_time": "14:42"
+      },
+      {
+        "type": "run",
+        "distance_km": 1.82,
+        "pace_per_km": "10:56",
+        "avg_hr": 101,
+        "max_hr": 121,
+        "cadence": 131,
+        "training_load": 5,
+        "laps": [
+          {
+            "distance": 1000,
+            "duration": 659,
+            "avg_hr": 101,
+            "max_hr": 121,
+            "pace_sec": 659,
+            "pace_str": "10:59"
+          },
+          {
+            "distance": 820,
+            "duration": 535,
+            "avg_hr": 100,
+            "max_hr": 106,
+            "pace_sec": 653,
+            "pace_str": "10:53"
+          }
+        ],
+        "garmin_id": 25469701594,
+        "start_time": "15:47",
+        "rpe": 4,
+        "feel": 50
+      }
+    ]
+  },
+  "2026-12-23": {
+    "planned": "수영 수업",
+    "done": true,
+    "actual": "수영 825m 34분 @1:36/100m",
+    "metrics": {
+      "type": "swim",
+      "distance_m": 825,
+      "duration_min": 34.1,
+      "moving_min": 13.3,
+      "pace_per_100m": "1:36",
+      "avg_hr": 109,
+      "max_hr": 142,
+      "swolf": 32,
+      "strokes": 250,
+      "avg_spm": null,
+      "training_load": 21
+    },
+    "training_zone": "easy",
+    "note": "유산소 1.6 / 무산소 0.2 | 부하 21",
+    "garmin_id": 25477920431,
+    "start_time": "06:21",
+    "garmin_ids": [
+      25477920431
+    ],
+    "all_metrics": [
+      {
+        "type": "swim",
+        "distance_m": 825,
+        "duration_sec": 2046.0,
+        "avg_hr": 109,
+        "max_hr": 142,
+        "avg_pace": "1:36",
+        "avg_speed": null,
+        "training_load": 21,
+        "garmin_id": 25477920431,
+        "laps": null,
+        "open_water": false,
+        "start_time": "06:21",
+        "duration_min": 34.1,
+        "moving_min": 13.3,
+        "pace_per_100m": "1:36",
+        "swolf": 32,
+        "strokes": 250,
+        "avg_spm": null,
+        "rpe": 3,
+        "feel": 50
+      }
+    ]
   }
 }
