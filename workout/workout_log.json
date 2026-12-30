@@ -22858,5 +22858,37 @@
         "start_time": "11:16"
       }
     ]
+  },
+  "2026-12-29": {
+    "planned": "러닝 Easy/품질",
+    "done": true,
+    "actual": "근력 훈련 58분",
+    "metrics": {
+      "type": "strength",
+      "training_load": 29
+    },
+    "training_zone": "easy",
+    "note": "유산소 1.4 / 무산소 1.0 | 부하 29",
+    "garmin_id": 25539358951,
+    "start_time": "11:48",
+    "garmin_ids": [
+      25539358951
+    ],
+    "all_metrics": [
+      {
+        "type": "strength",
+        "distance_m": null,
+        "duration_sec": null,
+        "avg_hr": null,
+        "max_hr": null,
+        "avg_pace": null,
+        "avg_speed": null,
+        "training_load": 29,
+        "garmin_id": 25539358951,
+        "laps": null,
+        "open_water": false,
+        "start_time": "11:48"
+      }
+    ]
   }
 }
