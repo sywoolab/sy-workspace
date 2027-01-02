@@ -22890,5 +22890,104 @@
         "start_time": "11:48"
       }
     ]
+  },
+  "2027-01-01": {
+    "planned": "기본 휴식 (수영 가면 가볍게)",
+    "done": true,
+    "actual": "근력 훈련 107분",
+    "metrics": {
+      "type": "strength",
+      "training_load": 31
+    },
+    "training_zone": "easy",
+    "note": "유산소 1.3 / 무산소 1.5 | 부하 31",
+    "garmin_id": 25572984100,
+    "start_time": "10:38",
+    "garmin_ids": [
+      25572984100
+    ],
+    "all_metrics": [
+      {
+        "type": "strength",
+        "distance_m": null,
+        "duration_sec": null,
+        "avg_hr": null,
+        "max_hr": null,
+        "avg_pace": null,
+        "avg_speed": null,
+        "training_load": 31,
+        "garmin_id": 25572984100,
+        "laps": null,
+        "open_water": false,
+        "start_time": "10:38"
+      }
+    ]
+  },
+  "2027-01-02": {
+    "planned": "수영 개인강습 + 롱런",
+    "done": true,
+    "actual": "수영 850m 49분 @1:51/100m + 수영 125m 4분 @2:06/100m",
+    "metrics": {
+      "type": "swim",
+      "distance_m": 125,
+      "duration_min": 3.7,
+      "moving_min": 2.6,
+      "pace_per_100m": "2:06",
+      "avg_hr": 143,
+      "max_hr": 167,
+      "swolf": 45,
+      "strokes": 64,
+      "avg_spm": null,
+      "training_load": 21
+    },
+    "training_zone": "moderate",
+    "note": "유산소 3.1 / 무산소 3.0 | 부하 141 | 유산소 1.2 / 무산소 0.6 | 부하 21",
+    "garmin_id": 25581692046,
+    "start_time": "07:11",
+    "garmin_ids": [
+      25581691699,
+      25581692046
+    ],
+    "all_metrics": [
+      {
+        "type": "swim",
+        "distance_m": 850,
+        "duration_sec": 2922.0,
+        "avg_hr": 135,
+        "max_hr": 169,
+        "avg_pace": "1:51",
+        "avg_speed": null,
+        "training_load": 141,
+        "garmin_id": 25581691699,
+        "laps": null,
+        "open_water": false,
+        "start_time": "07:11",
+        "duration_min": 48.7,
+        "moving_min": 15.8,
+        "pace_per_100m": "1:51",
+        "swolf": 37,
+        "strokes": 323,
+        "avg_spm": null,
+        "rpe": 4,
+        "feel": 50
+      },
+      {
+        "type": "swim",
+        "distance_m": 125,
+        "duration_min": 3.7,
+        "moving_min": 2.6,
+        "pace_per_100m": "2:06",
+        "avg_hr": 143,
+        "max_hr": 167,
+        "swolf": 45,
+        "strokes": 64,
+        "avg_spm": null,
+        "training_load": 21,
+        "garmin_id": 25581692046,
+        "start_time": "08:02",
+        "rpe": 1,
+        "feel": 50
+      }
+    ]
   }
 }
